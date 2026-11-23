@@ -12,3 +12,6 @@
 **/*.pkl
 **/*.log
 !**/.env.example
+!lab5/proj/secrets/
+lab5/proj/secrets/*
+!lab5/proj/secrets/*.example
