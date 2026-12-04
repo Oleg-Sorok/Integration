@@ -1,0 +1,15 @@
+﻿.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.pyc
+*.pyo
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+mlruns/
