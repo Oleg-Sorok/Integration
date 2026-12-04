@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+secrets/db_password
+secrets/jwt_secret_key
+uv.lock.bak
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.parquet
+*.csv
+artifacts/
+
+secrets/grafana_password.txt
+
+# Only placeholder examples can be committed; never the real secrets.
+secrets/*
+!secrets/*.example

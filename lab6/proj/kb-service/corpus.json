@@ -1,0 +1,44 @@
+[
+  {
+    "source": "lab6-feature-notes",
+    "section": "GrLivArea",
+    "page": null,
+    "content": "GrLivArea (gr_liv_area) measures finished living space above ground in square feet. More usable living space can contribute to market value, all else equal. This field excludes basement area."
+  },
+  {
+    "source": "lab6-feature-notes",
+    "section": "TotalBsmtSF",
+    "page": null,
+    "content": "TotalBsmtSF (total_bsmt_sf) is the total basement area in square feet. Basement space may provide storage or additional usable space. Its contribution depends on condition and finish, which are not described by this field alone."
+  },
+  {
+    "source": "lab6-feature-notes",
+    "section": "GarageArea",
+    "page": null,
+    "content": "GarageArea (garage_area) measures the garage floor area in square feet. A garage provides parking and storage. Garage area alone does not describe garage condition or the number of vehicles accommodated."
+  },
+  {
+    "source": "lab6-feature-notes",
+    "section": "YearBuilt",
+    "page": null,
+    "content": "YearBuilt (year_built) records the original construction year. A more recent construction year may indicate newer building standards, but age alone does not establish condition or renovation history."
+  },
+  {
+    "source": "lab6-feature-notes",
+    "section": "OverallQual",
+    "page": null,
+    "content": "OverallQual (overall_qual) describes the overall material and finish quality on a scale from 1 to 10. Higher ratings represent better quality. Quality can be associated with market value, all else equal."
+  },
+  {
+    "source": "lab6-feature-notes",
+    "section": "MSZoning",
+    "page": null,
+    "content": "MSZoning (ms_zoning) is a zoning classification, not a neighborhood identifier. Examples include RL (low-density residential), RM (medium-density residential), FV (floating village residential), RH (high-density residential), and C (commercial). A zoning category alone does not establish local prices."
+  },
+  {
+    "source": "lab6-feature-notes",
+    "section": "Interpretation",
+    "page": null,
+    "content": "An explanation supported by property-feature notes provides context; it is not a causal decomposition of a machine-learning prediction. The price is determined by the trained model. Feature contributions cannot be quantified from a data dictionary alone."
+  }
+]
